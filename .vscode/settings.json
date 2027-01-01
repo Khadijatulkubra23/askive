@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+  "mypy-type-checker.interpreter": [
+    "${workspaceFolder}/backend/.venv/Scripts/python.exe"
+  ]
+}
